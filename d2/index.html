@@ -3,7 +3,7 @@
 <script>(function(){try{
   var u=new URLSearchParams(location.search);
   var d=u.get("d"); if(!/^[1-4]$/.test(d||"")) d=localStorage.getItem("cp_skin");
-  if(!/^[1-4]$/.test(d||"")) d="1";
+  d="2"; /* frozen: this folder is direction 2 */
   document.documentElement.setAttribute("data-skin",d);
   var t=u.get("theme"); t=(t==="light"||t==="dark")?t:localStorage.getItem("cp_theme");
   if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);
