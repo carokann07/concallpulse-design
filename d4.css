@@ -226,6 +226,7 @@ table.tbl tr:last-child td{border-bottom:0}
   .rail-note{max-width:none}
   .figs{grid-template-columns:minmax(0,1fr)}
   .fig{min-width:0}
-  .fig-v{font-size:clamp(1.75rem,9vw,2.5rem)}
+  .fig-v{font-size:clamp(1.75rem,9vw,2.5rem);text-align:left}
+  .fig-c{text-align:left}
   .app-notes{columns:1}
 }
