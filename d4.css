@@ -214,3 +214,18 @@ table.tbl tr:last-child td{border-bottom:0}
   *,*::before,*::after{animation-duration:.001ms !important;transition-duration:.001ms !important}
   .rise{opacity:1;transform:none}
 }
+
+/* narrow screens: the rail becomes a wrapped index and nothing may force the page wider */
+.reg-main{min-width:0}
+.figs{min-width:0}
+@media(max-width:900px){
+  .reg{grid-template-columns:minmax(0,1fr)}
+  .reg-rail{min-width:0}
+  .rail{flex-direction:row;flex-wrap:wrap;gap:.3rem 1rem;min-width:0}
+  .rail a{white-space:normal}
+  .rail-note{max-width:none}
+  .figs{grid-template-columns:minmax(0,1fr)}
+  .fig{min-width:0}
+  .fig-v{font-size:clamp(1.75rem,9vw,2.5rem)}
+  .app-notes{columns:1}
+}

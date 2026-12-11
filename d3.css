@@ -202,3 +202,10 @@ table.tbl tr:last-child td{border-bottom:0}
   *,*::before,*::after{animation-duration:.001ms !important;transition-duration:.001ms !important}
   .rise{opacity:1;transform:none}
 }
+
+/* on a phone a fixed status line covers the pane it describes */
+@media(max-width:760px){
+  .statusline{position:static;flex-wrap:wrap;gap:.4rem 1rem;padding:.4rem var(--gut)}
+  .status-r{margin-left:0;flex-basis:100%}
+  .ws{padding-bottom:1rem}
+}
