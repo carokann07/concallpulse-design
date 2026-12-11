@@ -267,10 +267,10 @@ html[data-theme="light"] .border-t.border-white\/20{border-color:#cbd5e1}
 
 <nav id="homeTabs" aria-label="Home sections">
   <div class="tabs-in">
-    <a href="/" onclick="return homeNav(event,'/')" data-home-tab="/" class="tab">Start</a>
-    <a href="/market" onclick="return homeNav(event,'/market')" data-home-tab="/market" class="tab">Market</a>
-    <a href="/scans" onclick="return homeNav(event,'/scans')" data-home-tab="/scans" class="tab">Scans</a>
-    <a href="/pivots" onclick="return homeNav(event,'/pivots')" data-home-tab="/pivots" class="tab">Pivots</a>
+    <a href="#" onclick="return false" data-home-tab="/" class="tab">Start</a>
+    <a href="#" onclick="return false" data-home-tab="/market" class="tab">Market</a>
+    <a href="#" onclick="return false" data-home-tab="/scans" class="tab">Scans</a>
+    <a href="#" onclick="return false" data-home-tab="/pivots" class="tab">Pivots</a>
   </div>
 </nav>
 
@@ -602,7 +602,7 @@ html[data-theme="light"] .border-t.border-white\/20{border-color:#cbd5e1}
   <p class="text-zinc-400 text-sm mt-1">The state of each source behind this site, in one place rather than on the front page.</p>
   <div class="glass rounded-3xl p-5 mt-4">
     <p class="text-sm font-bold">What is real today</p>
-    <p class="text-zinc-400 text-sm mt-1">The <a href="/pivots" onclick="return homeNav(event,'/pivots')" class="text-orange-400 underline">Pivots and relative strength</a> screen runs on live data for every NSE name, and the gainers and losers lists come from the exchange feed. The three scan cards are built from the stored call transcripts, the guidance ledger and the filed XBRL: a company appears only if a quoted sentence matches and the paragraph's page is known, and the count is the number of companies that match, not a sample.</p>
+    <p class="text-zinc-400 text-sm mt-1">The <a href="#" onclick="return false" class="text-orange-400 underline">Pivots and relative strength</a> screen runs on live data for every NSE name, and the gainers and losers lists come from the exchange feed. The three scan cards are built from the stored call transcripts, the guidance ledger and the filed XBRL: a company appears only if a quoted sentence matches and the paragraph's page is known, and the count is the number of companies that match, not a sample.</p>
   </div>
   <div class="glass rounded-3xl p-5 mt-4"><p class="text-sm font-bold">What the concall section will do, and is not doing yet</p><p class="text-zinc-400 text-sm mt-1 leading-relaxed">Built and running as a script: finding each company's latest earnings-call transcript in its exchange filings, extracting the text, and writing the cited analysis (figures, topic counts, analyst questions, no scores). Not built: management tone, call alerts, and any transcript whose speaker layout the parser cannot attribute to a person; those companies say why instead of showing a number.</p><p class="text-[11px] text-zinc-500 mt-2" id="ccSample"></p></div>
   <div class="glass rounded-3xl p-5 mt-4"><p class="text-sm font-bold">How far back the record goes</p><p class="text-zinc-400 text-sm mt-1 leading-relaxed">Where a company holds calls, the exchange index carries a median of 20 earlier quarters of transcript, reaching back to 2013 for the older names. Micro caps and SME names mostly hold none. The quarter-on-quarter comparison on a company page prints how many calls it compared, so it cannot imply a longer history than is stored.</p></div>
@@ -3110,7 +3110,7 @@ function setSkin(e,n){
 function applySkin(n){
   n=String(n||'1'); if(!/^[1-4]$/.test(n)) n='1';
   document.documentElement.setAttribute('data-skin',n);
-  var l=document.getElementById('skinCss'); if(l){ var href='/d'+n+'.css'; if(l.getAttribute('href')!==href) l.setAttribute('href',href); }
+  var l=document.getElementById('skinCss'); if(l){ var href='../d'+n+'.css'; if(l.getAttribute('href')!==href) l.setAttribute('href',href); }
   try{ localStorage.setItem('cp_skin',n); }catch(_){}
   Array.prototype.forEach.call(document.querySelectorAll('[data-skin-link]'),function(a){
     if(a.getAttribute('data-skin-link')===n) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');
