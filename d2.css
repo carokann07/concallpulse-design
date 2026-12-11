@@ -118,7 +118,7 @@ mark{background:var(--acc-soft)}
   font-family:var(--f-mono);font-size:var(--t-mic);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
 .note-p{margin:0 0 1.15rem;font-size:var(--t-b);line-height:1.68}
 .note-p b{font-weight:600;font-variant-numeric:tabular-nums;font-family:var(--f-mono);font-size:.9375rem;letter-spacing:-.01em}
-.note-p.drop::first-letter{float:left;font-family:var(--f-disp);font-size:3.4rem;line-height:.82;padding:.1rem .45rem 0 0;color:var(--acc)}
+/* no drop cap: at this measure it left the first word stranded beside a gap */
 .note-p sup{font-family:var(--f-mono);font-size:.625rem;color:var(--acc);padding-left:.1rem}
 .note-sub{margin:2.25rem 0 .85rem;padding-top:.9rem;border-top:2px solid var(--ink);
   font-family:var(--f-disp);font-size:var(--t-h3);font-weight:600;letter-spacing:-.005em}
